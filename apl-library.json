@@ -1,0 +1,20 @@
+{
+  "name": "datetime_quarter",
+  "package": "datetime-quarter",
+  "version": "1.0.0",
+  "title": "مكتبة datetime_quarter — مكتبة datequarter للغة APL للغة APL",
+  "description": "مكتبة datequarter للغة APL. كلمات عربية للغة APL تلف حزمة datequarter.",
+  "entry": "datetime_quarter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datetime-quarter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datetime_quarter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datetime_quarter"
+}
