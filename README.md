@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة datetime_quarter للغة APL
 
 مكتبة datequarter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datequarter`.
